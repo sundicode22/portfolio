@@ -61,6 +61,8 @@ const CATEGORY_GRADIENTS: Record<string, string> = {
     "from-amber-500/15 via-orange-500/10 to-transparent dark:from-amber-400/15 dark:via-orange-500/10",
   Infrastructure:
     "from-zinc-500/15 via-slate-500/10 to-transparent dark:from-zinc-400/15 dark:via-slate-500/10",
+  API:
+    "from-cyan-500/15 via-[#6495ED]/15 to-transparent dark:from-cyan-400/15 dark:via-[#6495ED]/15",
   Other:
     "from-rose-500/15 via-pink-500/10 to-transparent dark:from-rose-400/15 dark:via-pink-500/10",
 }
@@ -106,7 +108,9 @@ export function PortfolioView({ data }: { data: PortfolioData }) {
   )
 
   const categories = React.useMemo(() => {
-    const unique = Array.from(new Set(publishedProjects.map((p) => p.category)))
+    const unique = Array.from(
+      new Set([...publishedProjects.map((p) => p.category), "API"])
+    )
     return ["All", ...unique]
   }, [publishedProjects])
 
@@ -391,6 +395,11 @@ export function PortfolioView({ data }: { data: PortfolioData }) {
                 </div>
               </div>
 
+              {filteredProjects.length === 0 ? (
+                <div className="rounded-2xl border border-dashed border-border/70 px-4 py-8 text-center text-xs text-muted-foreground">
+                  No projects published under {selectedCategory} yet.
+                </div>
+              ) : (
               <motion.div
                 layout
                 className="grid grid-cols-1 gap-5 md:grid-cols-2"
@@ -524,6 +533,7 @@ export function PortfolioView({ data }: { data: PortfolioData }) {
                   })}
                 </AnimatePresence>
               </motion.div>
+              )}
             </section>
 
             <Separator className="bg-border/60" />

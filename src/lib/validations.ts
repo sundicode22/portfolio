@@ -7,6 +7,7 @@ export const PROJECT_CATEGORIES = [
   "SaaS",
   "E-Commerce",
   "Infrastructure",
+  "API",
   "Other",
 ] as const
 

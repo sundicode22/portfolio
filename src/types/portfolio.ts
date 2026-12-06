@@ -5,6 +5,7 @@ export type ProjectCategory =
   | "SaaS"
   | "E-Commerce"
   | "Infrastructure"
+  | "API"
   | "Other"
 
 export interface ProfileData {
