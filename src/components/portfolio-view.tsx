@@ -454,6 +454,10 @@ export function PortfolioView({ data }: { data: PortfolioData }) {
                                         .toLowerCase()
                                         .includes("android") ? (
                                         <Smartphone className="size-3" />
+                                      ) : platform
+                                          .toLowerCase()
+                                          .includes("api") ? (
+                                        <Terminal className="size-3" />
                                       ) : (
                                         <Globe className="size-3" />
                                       )}

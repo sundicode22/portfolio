@@ -494,6 +494,63 @@
       "order": 17,
       "createdAt": "2026-01-01T00:00:00.000Z",
       "updatedAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "instanvi-spend-api",
+      "slug": "instanvi-spend-api",
+      "title": "Instanvi Payroll & Expense API",
+      "tagline": "Multi-tenant REST API for Instanvi Payroll, Employees, and Expense modules.",
+      "description": "REST API powering the Instanvi Payroll and Expense modules with bearer-token authentication, organization scoping, and location-locked mutations across pay runs, timesheets, PTO, benefits, taxes, procurement, budgets, terminals, reimbursements, and bills.",
+      "category": "API",
+      "stack": [
+        "NestJS",
+        "TypeScript",
+        "PostgreSQL",
+        "REST API Design"
+      ],
+      "platforms": [
+        "API",
+        "OpenAPI / Swagger"
+      ],
+      "liveUrl": "https://api.spend.instanvi.com/api/docs",
+      "highlights": [
+        "Organization-scoped & location-locked multi-tenant security headers",
+        "Payroll & Employees modules: pay runs, timesheets, PTO, benefits, taxes, procurement",
+        "Expense modules: budgets, terminals, transactions, reimbursements, and bills"
+      ],
+      "featured": true,
+      "published": true,
+      "order": 18,
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "updatedAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "instanvi-auth-api",
+      "slug": "instanvi-auth-api",
+      "title": "Instanvi Auth API",
+      "tagline": "Centralized authentication & Single Sign-On API secured by Better Auth.",
+      "description": "Central authentication and Single Sign-On (SSO) API powering unified identity and session management across the Instanvi ecosystem, secured by Better Auth.",
+      "category": "API",
+      "stack": [
+        "NestJS",
+        "TypeScript",
+        "Auth & SSO",
+        "REST API Design"
+      ],
+      "platforms": [
+        "API",
+        "OpenAPI / Swagger"
+      ],
+      "liveUrl": "https://api.auth.instanvi.com/api/docs#/",
+      "highlights": [
+        "Centralized SSO authentication and session lifecycle across Instanvi apps",
+        "Secured by Better Auth with interactive OpenAPI reference docs"
+      ],
+      "featured": true,
+      "published": true,
+      "order": 19,
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "updatedAt": "2026-01-01T00:00:00.000Z"
     }
   ],
   "experiences": [
