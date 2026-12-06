@@ -16,6 +16,7 @@ export interface ProfileData {
   email: string
   phone: string
   github: string
+  linkedin?: string
   website: string
   availability: string
   available: boolean

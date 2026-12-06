@@ -48,6 +48,7 @@ export function ProfileForm({
       email: profile.email,
       phone: profile.phone,
       github: profile.github,
+      linkedin: profile.linkedin ?? "",
       website: profile.website,
       availability: profile.availability,
       available: profile.available,
@@ -73,6 +74,7 @@ export function ProfileForm({
       email: profile.email,
       phone: profile.phone,
       github: profile.github,
+      linkedin: profile.linkedin ?? "",
       website: profile.website,
       availability: profile.availability,
       available: profile.available,
@@ -291,6 +293,32 @@ export function ProfileForm({
                     {...field}
                     id="prof-github"
                     type="url"
+                    aria-invalid={fieldState.invalid}
+                    className="rounded-xl"
+                  />
+                  {fieldState.invalid && (
+                    <FieldError
+                      className="text-xs"
+                      errors={[fieldState.error]}
+                    />
+                  )}
+                </Field>
+              )}
+            />
+
+            <Controller
+              name="linkedin"
+              control={form.control}
+              render={({ field, fieldState }) => (
+                <Field data-invalid={fieldState.invalid}>
+                  <FieldLabel htmlFor="prof-linkedin" className="text-xs">
+                    LinkedIn URL
+                  </FieldLabel>
+                  <Input
+                    {...field}
+                    id="prof-linkedin"
+                    type="url"
+                    placeholder="https://www.linkedin.com/in/..."
                     aria-invalid={fieldState.invalid}
                     className="rounded-xl"
                   />

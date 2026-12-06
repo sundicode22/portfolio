@@ -20,7 +20,7 @@ export default function OpenGraphImage() {
           justifyContent: "space-between",
           backgroundColor: "#0c111d",
           backgroundImage:
-            "radial-gradient(circle at 85% 15%, rgba(100, 149, 237, 0.28), transparent 45%), radial-gradient(circle at 15% 85%, rgba(100, 149, 237, 0.16), transparent 45%)",
+            "radial-gradient(circle at 85% 15%, rgba(100, 149, 237, 0.32), transparent 45%), radial-gradient(circle at 15% 85%, rgba(100, 149, 237, 0.18), transparent 45%)",
           padding: "64px",
           color: "#f8fafc",
           fontFamily: "sans-serif",
@@ -29,8 +29,8 @@ export default function OpenGraphImage() {
         <div style={{ display: "flex", alignItems: "center", gap: "16px" }}>
           <div
             style={{
-              width: "52px",
-              height: "52px",
+              width: "54px",
+              height: "54px",
               borderRadius: "9999px",
               backgroundColor: "#6495ed",
               color: "#ffffff",
@@ -64,7 +64,7 @@ export default function OpenGraphImage() {
               fontWeight: 500,
             }}
           >
-            Open to Remote Roles
+            Open to Remote Full-Time &amp; Contract
           </div>
         </div>
 
@@ -92,12 +92,13 @@ export default function OpenGraphImage() {
             style={{
               fontSize: "22px",
               color: "#94a3b8",
-              maxWidth: "880px",
+              maxWidth: "900px",
               lineHeight: 1.45,
             }}
           >
-            Building fintech, logistics, e-commerce, and hiring products with
-            Next.js, NestJS, React Native, Go &amp; Supabase.
+            Fintech, Mobile Money (MTN MoMo &amp; Orange Money), Logistics,
+            POS, E-Commerce &amp; Hiring Platforms — Next.js, NestJS, React
+            Native, Go &amp; Supabase.
           </div>
         </div>
 
@@ -113,7 +114,7 @@ export default function OpenGraphImage() {
           }}
         >
           <span>Douala, Cameroon (UTC+1)</span>
-          <span>Next.js · NestJS · React Native · Go</span>
+          <span>17+ Shipped Products · EN / FR / ZH</span>
         </div>
       </div>
     ),

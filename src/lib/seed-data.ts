@@ -12,6 +12,7 @@ export const SEED_PORTFOLIO: PortfolioData = {
     email: "charlessundi2003@gmail.com",
     phone: "+237 653 87 81 90",
     github: "https://github.com/sundicode22",
+    linkedin: "https://www.linkedin.com/in/charles-sundi-8ba005255",
     website: "https://github.com/sundicode22",
     availability: "Open to remote full-time & contract roles",
     available: true,

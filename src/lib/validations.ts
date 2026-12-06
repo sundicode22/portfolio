@@ -230,6 +230,7 @@ export const profileFormSchema = z.object({
     .min(5, "Phone number must be at least 5 characters.")
     .max(40, "Phone number must be 40 characters or less."),
   github: requiredHttpUrlSchema,
+  linkedin: optionalUrlSchema,
   website: optionalUrlSchema,
   availability: z
     .string()
