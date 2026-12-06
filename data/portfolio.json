@@ -1,0 +1,725 @@
+{
+  "profile": {
+    "name": "Ekema Charles Sundi",
+    "handle": "sundicode",
+    "role": "Senior Full-Stack Mobile & Web Developer",
+    "location": "Douala, Cameroon",
+    "timezone": "UTC+1",
+    "email": "charlessundi2003@gmail.com",
+    "phone": "+237 653 87 81 90",
+    "github": "https://github.com/sundicode22",
+    "website": "https://github.com/sundicode22",
+    "availability": "Open to remote full-time & contract roles",
+    "available": true,
+    "summary": "Senior full-stack developer with 4 years of experience building web and mobile products for fintech, logistics, e-commerce and hiring. I ship payments, expense and budgeting, POS and accounting, notification and logistics apps with Next.js, NestJS, Node.js, React Native and Supabase, while moving core backend services to Go.",
+    "avatarUrl": "/my-photo.jpeg",
+    "highlights": [
+      {
+        "label": "Experience",
+        "value": "4+ Years"
+      },
+      {
+        "label": "Products Shipped",
+        "value": "9+"
+      },
+      {
+        "label": "Mobile Releases",
+        "value": "Google Play"
+      },
+      {
+        "label": "Markets",
+        "value": "EN · FR · ZH"
+      }
+    ]
+  },
+  "projects": [
+    {
+      "id": "instanvi-pay",
+      "slug": "instanvi-pay",
+      "title": "Instanvi Pay",
+      "tagline": "Mobile money & invoicing platform for businesses in Cameroon.",
+      "description": "A full-featured mobile money application for businesses in Cameroon. Users collect and send payments with MTN MoMo and Orange Money, create invoices and payment links, publish a product catalog, and withdraw to verified numbers with PIN or biometric confirmation.",
+      "category": "Fintech",
+      "stack": [
+        "React Native",
+        "Next.js",
+        "NestJS",
+        "MTN MoMo",
+        "Orange Money"
+      ],
+      "platforms": [
+        "Web",
+        "Android (Google Play)"
+      ],
+      "liveUrl": "https://payments.instanvi.com",
+      "playStoreUrl": "https://play.google.com/store",
+      "highlights": [
+        "MTN MoMo and Orange Money collection, payouts, and verified withdrawals",
+        "Invoices, shareable payment links, and public product catalogs",
+        "Multi-organization workspace with role-based access control",
+        "Bilingual English and French product experience"
+      ],
+      "featured": true,
+      "published": true,
+      "order": 1,
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "updatedAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "ntigi-kassongo",
+      "slug": "ntigi-kassongo",
+      "title": "NTIGI & Kassongo",
+      "tagline": "Cross-border logistics platform, courier dashboard & mobile app.",
+      "description": "An agency dashboard for courier and logistics management on web paired with Kassongo, the customer mobile app on Google Play. Customers ship and track parcels across borders, use virtual warehouses and lockers, estimate customs duties, verify identity via camera KYC, and pay with mobile money.",
+      "category": "Logistics",
+      "stack": [
+        "Node.js",
+        "Next.js",
+        "React Native",
+        "KYC",
+        "Mobile Money"
+      ],
+      "platforms": [
+        "Web",
+        "Android (Google Play)"
+      ],
+      "liveUrl": "https://new.ntigi.cm",
+      "playStoreUrl": "https://play.google.com/store",
+      "highlights": [
+        "Cross-border parcel shipping, tracking, and customs duty estimation",
+        "Virtual warehouses, lockers, and camera-based KYC identity capture",
+        "Trilingual localization in English, French, and Chinese"
+      ],
+      "featured": true,
+      "published": true,
+      "order": 2,
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "updatedAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "glotesta",
+      "slug": "glotesta",
+      "title": "Glotesta",
+      "tagline": "Skills-based hiring platform powered by video-monitored tests.",
+      "description": "A skills-based hiring platform where employers assess candidates through video-monitored tests instead of traditional CVs. Includes dedicated employer and job-seeker accounts, a public jobs board, automated candidate ranking by assessment score, and English/French support.",
+      "category": "SaaS & Hiring",
+      "stack": [
+        "Next.js",
+        "Supabase",
+        "TypeScript",
+        "TailwindCSS"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "liveUrl": "https://glotesta.com",
+      "highlights": [
+        "Video-monitored candidate skill assessments replacing CV screening",
+        "Employer & job-seeker portals with a public jobs board",
+        "Automated candidate ranking by assessment score (EN / FR)"
+      ],
+      "featured": true,
+      "published": true,
+      "order": 3,
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "updatedAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "instanvi-spend",
+      "slug": "instanvi-spend",
+      "title": "Instanvi Spend",
+      "tagline": "Corporate expense tracking, budgeting, and employee management.",
+      "description": "An expense tracking and budgeting application built for companies to control team spending, allocate departmental budgets, and manage employee expense workflows.",
+      "category": "Fintech",
+      "stack": [
+        "Next.js",
+        "NestJS",
+        "TypeScript",
+        "PostgreSQL"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "liveUrl": "https://spend.instanvi.com",
+      "highlights": [
+        "Company budget allocation and real-time expense tracking",
+        "Employee role management and approval workflows"
+      ],
+      "featured": true,
+      "published": true,
+      "order": 4,
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "updatedAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "instanvi-potta",
+      "slug": "instanvi-potta",
+      "title": "Instanvi Potta",
+      "tagline": "Point-of-sale (POS) and accounting suite for businesses.",
+      "description": "A point-of-sale and accounting application enabling retail and service businesses to process sales, reconcile registers, and track accounting ledgers in one workspace.",
+      "category": "Fintech",
+      "stack": [
+        "Next.js",
+        "NestJS",
+        "Local-First",
+        "Offline Sync"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "liveUrl": "https://potta.instanvi.com",
+      "highlights": [
+        "Fast POS checkout with offline-resilient local-first workflows",
+        "Integrated business accounting and sales reporting"
+      ],
+      "featured": false,
+      "published": true,
+      "order": 5,
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "updatedAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "instanvi-signin",
+      "slug": "instanvi-signin",
+      "title": "Instanvi Sign-in",
+      "tagline": "Centralized Single Sign-On (SSO) identity service.",
+      "description": "The central authentication and single sign-on service for the Instanvi ecosystem—one login seamlessly grants access across Pay, Spend, Potta, and Talk.",
+      "category": "Infrastructure",
+      "stack": [
+        "Next.js",
+        "NestJS",
+        "SSO",
+        "OAuth2 / JWT"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "liveUrl": "https://auth.instanvi.com",
+      "highlights": [
+        "Unified SSO session across Pay, Spend, Potta, and Talk",
+        "Centralized security, permissions, and token lifecycle"
+      ],
+      "featured": false,
+      "published": true,
+      "order": 6,
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "updatedAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "instanvi-talk",
+      "slug": "instanvi-talk",
+      "title": "Instanvi Talk",
+      "tagline": "Real-time notification hub for the Instanvi platform.",
+      "description": "The dedicated notification service and messaging interface powering alerts, transactional updates, and operational notifications across the Instanvi suite.",
+      "category": "Infrastructure",
+      "stack": [
+        "Next.js",
+        "NestJS",
+        "Microservices"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "liveUrl": "https://talk.instanvi.com",
+      "highlights": [
+        "Cross-product transactional notifications and delivery tracking"
+      ],
+      "featured": false,
+      "published": true,
+      "order": 7,
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "updatedAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "uwa-house-of-style",
+      "slug": "uwa-house-of-style",
+      "title": "Uwa House of Style",
+      "tagline": "Bilingual online boutique for a Douala fashion brand.",
+      "description": "A bilingual (English/French) e-commerce storefront for a Douala fashion brand featuring a curated product catalog, instant search, shopping cart, customer accounts, discount codes, and shipping quotes.",
+      "category": "E-Commerce",
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "TailwindCSS",
+        "i18n (EN/FR)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "liveUrl": "https://uwahouse.com",
+      "highlights": [
+        "Bilingual EN/FR storefront with catalog search and filtering",
+        "Cart, customer accounts, promo codes, and shipping quotes"
+      ],
+      "featured": false,
+      "published": true,
+      "order": 8,
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "updatedAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "doctasimo",
+      "slug": "doctasimo",
+      "title": "Doctasimo",
+      "tagline": "Mobile-first herbal store with live delivery tracking.",
+      "description": "Built for a client in Cameroon: a mobile-first herbal products store where customers browse, pay with mobile money, and track orders and delivery in real time, paired with a web admin dashboard for inventory and sales analytics (100+ Android downloads).",
+      "category": "E-Commerce",
+      "stack": [
+        "React Native",
+        "Mobile Money",
+        "Web Dashboard"
+      ],
+      "platforms": [
+        "Android (Google Play)",
+        "Web Admin"
+      ],
+      "liveUrl": "https://doctasimo.com",
+      "playStoreUrl": "https://play.google.com/store",
+      "highlights": [
+        "100+ downloads on Google Play with mobile money checkout",
+        "Real-time order and delivery tracking for customers",
+        "Admin web dashboard for products, inventory, and sales analytics"
+      ],
+      "featured": false,
+      "published": true,
+      "order": 9,
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "updatedAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "nextiaa-vote",
+      "slug": "nextiaa-vote",
+      "title": "Nextiaa Vote",
+      "tagline": "Paid event voting and ticketing platform with Mobile Money & live results.",
+      "description": "Live event voting and ticketing platform for pageants, concerts, galas, and awards—supporting Mobile Money payments and real-time vote results.",
+      "category": "Fintech",
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "TailwindCSS",
+        "Mobile Money"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "liveUrl": "https://vote.uwahouse.com",
+      "highlights": [
+        "Paid voting and event ticketing powered by Mobile Money",
+        "Real-time leaderboards and live tally updates for events"
+      ],
+      "featured": true,
+      "published": true,
+      "order": 10,
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "updatedAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "evolve-church",
+      "slug": "evolve-church",
+      "title": "Evolve Church",
+      "tagline": "Multi-location church management software for people, giving, and events.",
+      "description": "Evolve ChMS unifies member directories, visitor CRM, giving and fund accounting, calendars, and campaigns for multi-location churches.",
+      "category": "SaaS",
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "TailwindCSS",
+        "PostgreSQL"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "liveUrl": "https://evolved-church.vercel.app",
+      "highlights": [
+        "Unified people & visitor CRM across multiple church locations",
+        "Giving, fund accounting, calendars, and outreach campaigns"
+      ],
+      "featured": false,
+      "published": true,
+      "order": 11,
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "updatedAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "seavv",
+      "slug": "seavv",
+      "title": "Seavv",
+      "tagline": "Hotel property management workspace built for hospitality staff.",
+      "description": "A modern hotel property management system (PMS) tailored for hospitality staff to coordinate rooms, guest stays, and daily operations.",
+      "category": "SaaS",
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "TailwindCSS"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "liveUrl": "https://seavv.vercel.app",
+      "highlights": [
+        "Staff-first hotel room and property operations workflow",
+        "Clean responsive dashboard for daily hospitality management"
+      ],
+      "featured": false,
+      "published": true,
+      "order": 12,
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "updatedAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "pressing-community",
+      "slug": "pressing-community",
+      "title": "The Pressing Community",
+      "tagline": "Cameroonian community platform for mutual aid, training, and opportunities.",
+      "description": "A community platform dedicated to solidarity, training, mentorship, and talent development—creating concrete opportunities across Cameroon.",
+      "category": "Other",
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "TailwindCSS"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "liveUrl": "https://www.pressing-community.org/",
+      "highlights": [
+        "Community hub for solidarity, training, and mentorship initiatives",
+        "French-first editorial presentation built for local talent growth"
+      ],
+      "featured": false,
+      "published": true,
+      "order": 13,
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "updatedAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "suuneo",
+      "slug": "suuneo",
+      "title": "Suuneo",
+      "tagline": "Real-time shipment & vessel tracking with invoicing and multi-channel alerts.",
+      "description": "Unified logistics platform to track shipments, routes, and vessels in real time, issue invoices, and notify customers via SMS, email, and WhatsApp from a single workspace.",
+      "category": "Logistics",
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "TailwindCSS",
+        "Node.js"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "liveUrl": "https://suuneo.vercel.app/",
+      "highlights": [
+        "Live tracking for shipments, routes, and maritime vessels",
+        "Automated invoicing and SMS, email & WhatsApp client notifications"
+      ],
+      "featured": true,
+      "published": true,
+      "order": 14,
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "updatedAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "2np",
+      "slug": "2np",
+      "title": "2NP",
+      "tagline": "Shipment tracking and logistics management system.",
+      "description": "A dedicated shipment tracking and management platform designed to organize parcels, statuses, and logistics operations.",
+      "category": "Logistics",
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "TailwindCSS"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "liveUrl": "https://2pn.vercel.app/",
+      "highlights": [
+        "Centralized parcel tracking and operational status workflows"
+      ],
+      "featured": false,
+      "published": true,
+      "order": 15,
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "updatedAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "nextiaa-admin",
+      "slug": "nextiaa-admin",
+      "title": "Nextiaa Admin",
+      "tagline": "Unified control plane to manage websites and platforms in one place.",
+      "description": "A centralized administration dashboard built to manage multiple websites, digital properties, and operational workflows from a single control panel.",
+      "category": "Infrastructure",
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "TailwindCSS"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "liveUrl": "https://nextiaasiteadmin.vercel.app/",
+      "highlights": [
+        "Multi-site management and platform administration from one hub"
+      ],
+      "featured": false,
+      "published": true,
+      "order": 16,
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "updatedAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "stephanie-et-loic",
+      "slug": "stephanie-et-loic",
+      "title": "Stéphanie & Loïc",
+      "tagline": "Bespoke wedding portal showcasing story, schedule, and guest information.",
+      "description": "A custom wedding celebration website presenting the couple's story, ceremony details, schedule, and practical guest information.",
+      "category": "Other",
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "TailwindCSS"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "liveUrl": "https://stephanieetloic.vercel.app/",
+      "highlights": [
+        "Interactive story timeline, ceremony schedule, and guest guide"
+      ],
+      "featured": false,
+      "published": true,
+      "order": 17,
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "updatedAt": "2026-01-01T00:00:00.000Z"
+    }
+  ],
+  "experiences": [
+    {
+      "id": "instanvi",
+      "role": "Senior Full-Stack Mobile & Web Developer",
+      "company": "Instanvi Ltd SARL",
+      "period": "Jan 2025 – Present",
+      "location": "Douala, Cameroon",
+      "current": true,
+      "summary": "Building connected fintech and logistics products across Next.js web apps, NestJS backends, Go services, and React Native mobile apps.",
+      "highlights": [
+        "Build and maintain products across the Instanvi platform (Pay, Spend, Potta, Talk, and shared SSO service).",
+        "Release React Native apps on Google Play, including Instanvi Pay and Kassongo (NTIGI logistics app).",
+        "Engineer MTN MoMo & Orange Money payment flows, invoices, payment links, and PIN/biometric payouts.",
+        "Design local-first, offline-syncing modules for reliability on unstable connections.",
+        "Maintain Docker & GitHub Actions CI/CD pipelines, migrate core services to Go, and mentor junior developers."
+      ],
+      "order": 1
+    },
+    {
+      "id": "windigitech",
+      "role": "Frontend Developer",
+      "company": "Windigitech",
+      "period": "2024",
+      "summary": "Built responsive interfaces for WingLog with React.js and TypeScript.",
+      "highlights": [
+        "Built responsive interfaces for WingLog with React.js and TypeScript.",
+        "Improved load performance and user experience through UI architecture and component optimization."
+      ],
+      "order": 2
+    },
+    {
+      "id": "bbrc-tech",
+      "role": "Backend Developer",
+      "company": "BBRC Tech",
+      "period": "2023 – 2024",
+      "summary": "Architected scalable REST APIs for multiple startup products.",
+      "highlights": [
+        "Built scalable REST APIs with Node.js and NestJS across multiple startup projects.",
+        "Integrated SQL and NoSQL databases and implemented secure authentication flows."
+      ],
+      "order": 3
+    },
+    {
+      "id": "beyond-technology",
+      "role": "React.js / Next.js / WordPress Developer",
+      "company": "Beyond Technology",
+      "period": "2023 – 2024",
+      "summary": "Delivered maintainable web applications and client websites.",
+      "highlights": [
+        "Delivered maintainable front-end applications and WordPress sites focused on performance, accessibility, and responsiveness."
+      ],
+      "order": 4
+    },
+    {
+      "id": "apc-training",
+      "role": "Frontend Developer (Internship)",
+      "company": "APC Training Center",
+      "period": "2023 – 2024",
+      "location": "Douala",
+      "highlights": [
+        "Worked with Beyond Technology Sarl on the APC E-Learning platform using Next.js and AWS."
+      ],
+      "order": 5
+    },
+    {
+      "id": "eureka-immigration",
+      "role": "Engineering Intern, IT Department",
+      "company": "Eureka Immigration",
+      "period": "2023",
+      "highlights": [
+        "Built an internal employee attendance tracking system and a CRM for the IT department."
+      ],
+      "order": 6
+    },
+    {
+      "id": "tectheads",
+      "role": "Backend Developer (Student Startup)",
+      "company": "TectHeads",
+      "period": "2022 – 2023",
+      "highlights": [
+        "Developed backend systems automating academic and administrative workflows."
+      ],
+      "order": 7
+    },
+    {
+      "id": "zakaz",
+      "role": "Backend Engineer",
+      "company": "Zakaz",
+      "period": "2022",
+      "highlights": [
+        "Built and maintained APIs for a food-delivery platform powering order processing and delivery logistics."
+      ],
+      "order": 8
+    },
+    {
+      "id": "foody-dash",
+      "role": "Frontend Developer",
+      "company": "Foody Dash",
+      "period": "2021 – 2022",
+      "highlights": [
+        "Implemented responsive user interfaces for a food-tech startup."
+      ],
+      "order": 9
+    }
+  ],
+  "skillGroups": [
+    {
+      "id": "frontend",
+      "category": "Front-end",
+      "items": [
+        "React.js",
+        "Next.js (SSR/SSG)",
+        "Vue.js",
+        "Redux",
+        "Vuex",
+        "TailwindCSS",
+        "Bootstrap 5",
+        "Svelte (learning)",
+        "TanStack Start (learning)"
+      ]
+    },
+    {
+      "id": "mobile",
+      "category": "Mobile",
+      "items": [
+        "React Native (Google Play)",
+        "Flutter (working knowledge)"
+      ]
+    },
+    {
+      "id": "backend",
+      "category": "Back-end",
+      "items": [
+        "NestJS",
+        "Node.js (Express, Fastify)",
+        "Go (active)",
+        "REST API Design",
+        "Auth & SSO",
+        "Microservices"
+      ]
+    },
+    {
+      "id": "databases",
+      "category": "Databases & BaaS",
+      "items": [
+        "PostgreSQL",
+        "MySQL",
+        "MongoDB",
+        "Firebase",
+        "Supabase"
+      ]
+    },
+    {
+      "id": "payments",
+      "category": "Payments & Integrations",
+      "items": [
+        "MTN MoMo",
+        "Orange Money",
+        "Invoices & Payment Links",
+        "KYC Document Capture"
+      ]
+    },
+    {
+      "id": "architecture",
+      "category": "Architecture",
+      "items": [
+        "Local-first & Offline-first",
+        "Background Sync",
+        "Multi-org RBAC Dashboards",
+        "i18n (EN / FR / ZH)"
+      ]
+    },
+    {
+      "id": "devops",
+      "category": "DevOps & Tooling",
+      "items": [
+        "Docker",
+        "GitHub Actions (CI/CD)",
+        "AWS",
+        "Git / GitHub",
+        "Agile"
+      ]
+    },
+    {
+      "id": "languages-code",
+      "category": "Languages",
+      "items": [
+        "TypeScript",
+        "JavaScript (ES6+)",
+        "Go",
+        "Python",
+        "PHP",
+        "Java",
+        "Dart"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "id": "ub-btech",
+      "degree": "BTech in Software Engineering",
+      "institution": "College of Technology, University of Buea"
+    },
+    {
+      "id": "gce-al",
+      "degree": "Cameroon GCE Advanced Level",
+      "institution": "Secondary Education"
+    },
+    {
+      "id": "gce-ol",
+      "degree": "Cameroon GCE Ordinary Level",
+      "institution": "Secondary Education"
+    }
+  ],
+  "languages": [
+    {
+      "id": "en",
+      "name": "English",
+      "level": "Fluent"
+    },
+    {
+      "id": "fr",
+      "name": "French",
+      "level": "Fluent"
+    }
+  ],
+  "updatedAt": "2026-12-05T23:45:15.408Z"
+}
