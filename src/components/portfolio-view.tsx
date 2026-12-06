@@ -681,7 +681,7 @@ export function PortfolioView({ data }: { data: PortfolioData }) {
                         <h3 className="text-xs font-semibold tracking-wide text-muted-foreground uppercase">
                           {group.category}
                         </h3>
-                        <div className="flex flex-wrap gap-2">
+                        <div className="flex flex-wrap gap-2.5">
                           {group.items.map((skill) => {
                             const highlighted =
                               skillQuery.trim().length > 0 &&
@@ -689,19 +689,18 @@ export function PortfolioView({ data }: { data: PortfolioData }) {
                                 .toLowerCase()
                                 .includes(skillQuery.trim().toLowerCase())
                             return (
-                              <Badge
+                              <span
                                 key={skill}
-                                variant={highlighted ? "default" : "outline"}
                                 className={cn(
-                                  "h-7 gap-1.5 rounded-full px-3 py-1 text-xs font-normal transition-colors",
+                                  "inline-flex h-9 items-center gap-2.5 rounded-full border px-3.5 py-1.5 text-[13px] font-normal transition-colors",
                                   highlighted
                                     ? "border-transparent bg-[#6495ED] text-white shadow-xs"
-                                    : "border-border/70 bg-card/60 hover:bg-muted/70"
+                                    : "border-border/70 bg-card/60 text-foreground hover:bg-muted/70"
                                 )}
                               >
-                                <SkillLogo name={skill} className="size-3.5 shrink-0" />
-                                {skill}
-                              </Badge>
+                                <SkillLogo name={skill} className="size-5 shrink-0" />
+                                <span>{skill}</span>
+                              </span>
                             )
                           })}
                         </div>
