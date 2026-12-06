@@ -362,7 +362,7 @@ export function PortfolioView({ data }: { data: PortfolioData }) {
                 </div>
 
                 {/* Animated Project Category Filter Pills */}
-                <div className="flex w-fit max-w-full flex-wrap items-center gap-1 rounded-2xl border border-border/60 bg-muted/40 p-1">
+                <div className="flex flex-wrap items-center gap-2">
                   {categories.map((category) => {
                     const active = selectedCategory === category
                     return (
@@ -371,10 +371,10 @@ export function PortfolioView({ data }: { data: PortfolioData }) {
                         type="button"
                         onClick={() => setSelectedCategory(category)}
                         className={cn(
-                          "relative cursor-pointer rounded-xl px-3 py-1.5 text-xs font-medium transition-colors",
+                          "relative cursor-pointer rounded-full border px-3.5 py-1.5 text-xs font-medium transition-colors",
                           active
-                            ? "text-white"
-                            : "text-muted-foreground hover:text-foreground"
+                            ? "border-transparent text-white"
+                            : "border-border/70 bg-muted/35 text-muted-foreground hover:bg-muted/70 hover:text-foreground"
                         )}
                       >
                         {active && (
@@ -385,7 +385,7 @@ export function PortfolioView({ data }: { data: PortfolioData }) {
                               stiffness: 400,
                               damping: 32,
                             }}
-                            className="absolute inset-0 rounded-xl bg-[#6495ED] shadow-xs shadow-[#6495ED]/30"
+                            className="absolute inset-0 rounded-full bg-[#6495ED] shadow-xs shadow-[#6495ED]/30"
                           />
                         )}
                         <span className="relative z-10">{category}</span>
@@ -692,7 +692,7 @@ export function PortfolioView({ data }: { data: PortfolioData }) {
               </div>
 
               {/* Animated Category Filter Pills for Skills */}
-              <div className="flex flex-wrap items-center gap-1 rounded-2xl border border-border/60 bg-muted/40 p-1">
+              <div className="flex flex-wrap items-center gap-2">
                 {skillCategories.map((category) => {
                   const active = selectedSkillCategory === category
                   return (
@@ -701,10 +701,10 @@ export function PortfolioView({ data }: { data: PortfolioData }) {
                       type="button"
                       onClick={() => setSelectedSkillCategory(category)}
                       className={cn(
-                        "relative cursor-pointer rounded-xl px-3 py-1.5 text-xs font-medium transition-colors",
+                        "relative cursor-pointer rounded-full border px-3.5 py-1.5 text-xs font-medium transition-colors",
                         active
-                          ? "text-white"
-                          : "text-muted-foreground hover:text-foreground"
+                          ? "border-transparent text-white"
+                          : "border-border/70 bg-muted/35 text-muted-foreground hover:bg-muted/70 hover:text-foreground"
                       )}
                     >
                       {active && (
@@ -715,7 +715,7 @@ export function PortfolioView({ data }: { data: PortfolioData }) {
                             stiffness: 400,
                             damping: 32,
                           }}
-                          className="absolute inset-0 rounded-xl bg-[#6495ED] shadow-xs shadow-[#6495ED]/30"
+                          className="absolute inset-0 rounded-full bg-[#6495ED] shadow-xs shadow-[#6495ED]/30"
                         />
                       )}
                       <span className="relative z-10">{category}</span>
