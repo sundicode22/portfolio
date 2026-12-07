@@ -179,8 +179,6 @@ export function PortfolioView({ data }: { data: PortfolioData }) {
 
       {/* Centered Container directly on main background */}
       <main className="relative mx-auto w-full max-w-4xl px-4 pt-14 pb-28 sm:px-6 sm:pt-20 sm:pb-32">
-        <div className="pointer-events-none absolute top-0 left-1/2 size-80 -translate-x-1/2 rounded-full bg-[#6495ED]/[0.07] blur-3xl dark:bg-[#6495ED]/[0.12]" />
-
         <div className="relative flex flex-col gap-20 sm:gap-24">
             {/* CENTERED DOCUMENT HEADER / ABOUT ME */}
             <motion.section

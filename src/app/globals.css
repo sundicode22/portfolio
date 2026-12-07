@@ -188,12 +188,14 @@
       from var(--beam-angle),
       transparent 0deg,
       transparent 55deg,
-      rgba(255, 255, 255, 0.95) 85deg,
-      #c6dcff 105deg,
+      rgba(208, 212, 218, 0.25) 72deg,
+      #d0d4da 95deg,
+      rgba(208, 212, 218, 0.25) 118deg,
       transparent 135deg,
       transparent 235deg,
-      rgba(255, 255, 255, 0.9) 265deg,
-      #9ec1ff 285deg,
+      rgba(208, 212, 218, 0.25) 252deg,
+      #d0d4da 275deg,
+      rgba(208, 212, 218, 0.25) 298deg,
       transparent 315deg
     );
     -webkit-mask:
@@ -227,7 +229,7 @@
     pointer-events: none;
   }
 
-  /* Running cornflower border gleam around project cards */
+  /* Running silver border gleam around project cards */
   .card-border-beam {
     position: relative;
   }
@@ -242,16 +244,15 @@
       from var(--beam-angle),
       transparent 0deg,
       transparent 70deg,
-      rgba(100, 149, 237, 0.25) 95deg,
-      #6495ed 118deg,
-      rgba(255, 255, 255, 0.9) 128deg,
-      #6495ed 138deg,
-      transparent 168deg,
+      rgba(192, 192, 192, 0.25) 95deg,
+      #c0c0c0 120deg,
+      rgba(192, 192, 192, 0.25) 145deg,
+      transparent 170deg,
       transparent 255deg,
-      rgba(100, 149, 237, 0.22) 280deg,
-      #6495ed 304deg,
-      rgba(255, 255, 255, 0.85) 314deg,
-      transparent 345deg
+      rgba(192, 192, 192, 0.25) 280deg,
+      #c0c0c0 305deg,
+      rgba(192, 192, 192, 0.25) 330deg,
+      transparent 355deg
     );
     -webkit-mask:
       linear-gradient(#fff 0 0) content-box,
@@ -261,7 +262,7 @@
       linear-gradient(#fff 0 0) content-box,
       linear-gradient(#fff 0 0);
     mask-composite: exclude;
-    opacity: 0.45;
+    opacity: 0.55;
     transition: opacity 0.35s ease;
     animation: beam-spin 6.5s linear infinite;
     pointer-events: none;
